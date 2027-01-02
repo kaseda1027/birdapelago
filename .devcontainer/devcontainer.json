@@ -1,0 +1,4 @@
+{
+    "image": "node:26-slim",
+    "forwardPorts": [5173]
+}

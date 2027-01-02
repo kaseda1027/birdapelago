@@ -1,0 +1,27 @@
+
+#header {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+#header-icon {
+    margin-left: 25px;
+    margin-right: 25px;
+    color: var(--accent);
+}
+
+#title {
+    color: var(--accent);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 28px;
+    font-variant: small-caps;
+    letter-spacing: 3px;
+    flex-grow: 1;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
